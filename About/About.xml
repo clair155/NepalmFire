@@ -1,0 +1,29 @@
+<ModMetaData>
+	<name>Nepalm Fire</name>
+	<packageId>Eclair155.nepalmfire</packageId>
+	<author>Eclair155</author>
+	<supportedVersions>
+		<li>1.6</li>
+	</supportedVersions>
+	<description>This mod adds nepalm fire effects and behaviors to RimWorld.</description>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+			<steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2009463077</steamWorkshopUrl>
+		</li>
+		<li>
+			<packageId>eclair155.fireflamework</packageId>
+			<displayName>Fire Flamework</displayName>
+			<!-- <steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2009463077</steamWorkshopUrl> -->
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>Ludeon.RimWorld</li>
+		<li>Ludeon.RimWorld.Royalty</li>
+		<li>Ludeon.RimWorld.Ideology</li>
+		<li>Ludeon.RimWorld.Biotech</li>
+		<li>brrainz.harmony</li>
+	</loadAfter>
+</ModMetaData>

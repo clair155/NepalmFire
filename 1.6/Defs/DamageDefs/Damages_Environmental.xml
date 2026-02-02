@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+    <DamageDef ParentName="Flame" Name="NepalmFlame">
+        <defName>NepalmFlame</defName>
+        <workerClass>NepalmFire.DamageWorker_NepalmFlame</workerClass>
+        <label>nepalm flame</label>
+        <deathMessage>{0} has nepalm burned to death.</deathMessage>
+        <hediff>NepalmBurn</hediff>
+        <!-- <minDamageToFragment>40</minDamageToFragment>
+        <defaultDamage>30</defaultDamage> -->
+        <explosionCellFleck>BlastNepalmFlame</explosionCellFleck>
+        <!-- <explosionColorCenter>(1, 0.7, 0.7)</explosionColorCenter>
+        <explosionColorEdge>(1, 1, 0.7)</explosionColorEdge> -->
+    </DamageDef>
+
+    <DamageDef ParentName="NepalmFlame">
+        <defName>NepalmBurn</defName>
+        <label>nepalm burn</label>
+        <workerClass>DamageWorker_AddInjury</workerClass>
+    </DamageDef>
+
+    <DamageDef>
+        <defName>NepalmExtinguish</defName>
+        <label>nepalm extinguish</label>
+        <workerClass>NepalmFire.DamageWorker_NepalmExtinguish</workerClass>
+        <canInterruptJobs>false</canInterruptJobs>
+        <makesBlood>false</makesBlood>
+        <defaultDamage>999999</defaultDamage>
+        <hediff>CoveredInFirefoam</hediff>
+        <explosionCellFleck>BlastExtinguisher</explosionCellFleck>
+        <explosionColorEdge>(1, 1, 1, 0.05)</explosionColorEdge>
+        <soundExplosion>Explosion_Stun</soundExplosion>
+        <harmsHealth>false</harmsHealth>
+        <combatLogRules>Damage_Extinguish</combatLogRules>
+        <consideredHelpful>true</consideredHelpful>
+    </DamageDef>
+
+</Defs>

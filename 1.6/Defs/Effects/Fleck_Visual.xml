@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+    <FleckDef ParentName="FleckBase_Thrown">
+        <defName>NepalmFireGlow</defName>
+        <graphicData>
+        <texPath>Things/Mote/NepalmFireGlow</texPath>
+        <shaderType>MoteGlow</shaderType>
+        </graphicData>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <fadeInTime>0.75</fadeInTime>
+        <solidTime>1.08</solidTime>
+        <fadeOutTime>0.8</fadeOutTime>
+    </FleckDef>
+
+    <FleckDef ParentName="FleckBase_Thrown">
+        <defName>NepalmMicroSparks</defName>
+        <graphicData>
+        <texPath>Things/Mote/NepalmMicroSparks</texPath>
+        <shaderType>MoteGlow</shaderType>
+        </graphicData>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <fadeInTime>0.75</fadeInTime>
+        <solidTime>0.5</solidTime>
+        <fadeOutTime>0.65</fadeOutTime>
+    </FleckDef>
+
+    <FleckDef ParentName="FleckBase">
+        <defName>BlastNepalmFlame</defName>
+        <graphicData>
+        <texPath>Things/Mote/BlastNepalmFlame</texPath>
+        <shaderType>TransparentPostLight</shaderType>
+        <renderInstanced>true</renderInstanced>
+        </graphicData>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <solidTime>0</solidTime>
+        <fadeOutTime>0.2</fadeOutTime>
+    </FleckDef>
+
+</Defs>

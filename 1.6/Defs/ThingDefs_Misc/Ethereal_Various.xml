@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+    <ThingDef ParentName="EtherealThingBase">
+        <defName>NepalmExplosion</defName>
+        <label>nepalm explosion</label>
+        <thingClass>NepalmFire.NepalmExplosion</thingClass>
+        <tickerType>Normal</tickerType>
+    </ThingDef>
+
+</Defs>
