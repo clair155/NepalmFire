@@ -1,24 +1,19 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  <ThingDef>
+  <ThingDef ParentName="FF_FireBase">
     <defName>NepalmFire</defName>
     <label>nepalm fire</label>
     <thingClass>NepalmFire.NepalmFire</thingClass>
-    <category>Attachment</category>
-    <tickerType>Normal</tickerType>
-    <forceDebugSpawnable>true</forceDebugSpawnable>
     <graphicData>
       <texPath>Things/Special/NepalmFire</texPath>
       <graphicClass>FireFlamework.Graphic_FireFrameFlicker</graphicClass>
       <shaderType>TransparentPostLight</shaderType>
     </graphicData> 
-    <altitudeLayer>PawnState</altitudeLayer>
-    <useHitPoints>false</useHitPoints>
-    <comps>
+    <comps Inherit="False">
       <li Class="CompProperties_Glower">
         <glowRadius>7</glowRadius>
-        <glowColor>(78, 226, 229, 0)</glowColor>
+        <glowColor>(188, 226, 229, 0)</glowColor>
       </li>
     </comps>
     <modExtensions>
@@ -26,8 +21,8 @@
         <SmokeFleckDef>Smoke</SmokeFleckDef>
         <MicroSparksFleckDef>NepalmMicroSparks</MicroSparksFleckDef>
         <FireGlowFleckDef>NepalmFireGlow</FireGlowFleckDef>
-        <extinguishDamageDef>NepalmExtinguish</extinguishDamageDef>
-        <FireIconPath>UI/Icons/NepalmBurning</FireIconPath>
+        <!-- <extinguishDamageDef>NepalmExtinguish</extinguishDamageDef> -->
+        <FireIconPath>UI/Icons/ColonistBar/NepalmBurning</FireIconPath>
         <FireAdjective>Nepalm</FireAdjective>
       </li>
     </modExtensions>

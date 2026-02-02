@@ -173,7 +173,7 @@ namespace NepalmFire
                 }
                 if (effectiveVacuumForFire > 0f)
                 {
-                    TakeDamage(new DamageInfo(DamageDefOf.Extinguish, 20f * effectiveVacuumForFire));
+                    TakeDamage(new DamageInfo(Ext.extinguishDamageDef, 20f * effectiveVacuumForFire));
                 }
             }
         }

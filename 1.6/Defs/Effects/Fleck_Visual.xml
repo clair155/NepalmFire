@@ -5,7 +5,7 @@
         <defName>NepalmFireGlow</defName>
         <graphicData>
         <texPath>Things/Mote/NepalmFireGlow</texPath>
-        <shaderType>MoteGlow</shaderType>
+        <shaderType>Mote</shaderType>
         </graphicData>
         <altitudeLayer>MoteOverhead</altitudeLayer>
         <fadeInTime>0.75</fadeInTime>
