@@ -24,6 +24,7 @@
         <!-- <extinguishDamageDef>NepalmExtinguish</extinguishDamageDef> -->
         <FireIconPath>UI/Icons/ColonistBar/NepalmBurning</FireIconPath>
         <FireAdjective>Nepalm</FireAdjective>
+        <CanBePutOutNormally>false</CanBePutOutNormally>
       </li>
     </modExtensions>
   </ThingDef>
