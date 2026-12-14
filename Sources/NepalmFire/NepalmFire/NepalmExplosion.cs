@@ -2,7 +2,6 @@
 using System.Linq;
 using UnityEngine;
 using Verse;
-using FireFlamework;
 
 namespace NepalmFire
 {

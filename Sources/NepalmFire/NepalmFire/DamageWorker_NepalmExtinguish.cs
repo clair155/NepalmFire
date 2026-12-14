@@ -1,6 +1,4 @@
-﻿using NepalmFire;
-using Verse;
-using FireFlamework;
+﻿using Verse;
 
 namespace NepalmFire
 {

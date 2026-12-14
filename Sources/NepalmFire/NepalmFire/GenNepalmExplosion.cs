@@ -1,7 +1,5 @@
-﻿using NepalmFire;
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using Verse;
-using FireFlamework;
 
 namespace NepalmFire
 {
